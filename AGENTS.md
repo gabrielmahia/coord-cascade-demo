@@ -5,7 +5,7 @@
 ## What this is
 Shows how drought signals cascade through Kenya's coordination infrastructure — drought → insurance + health + agriculture alerts
 
-- Primary language: Python. Last push: 2026-10-06. Homepage: https://coord-cascade.streamlit.app.
+- Primary language: Python. Last push: 2026-10-06. Not deployed (checked 2026-12-29).
 - Detected from the files: Python packaging, a Streamlit app.
 - CI workflows: ci.yml.
 - Generated on 2026-10-28 from the repository's own files and GitHub metadata, not reviewed line by line. Anything marked UNKNOWN could not be determined: confirm it before relying on it, and correct this file when you learn better.

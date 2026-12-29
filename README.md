@@ -2,7 +2,7 @@
 
 Demonstration of Kenya's coordination cascade infrastructure.
 
-Live: https://coord-cascade.streamlit.app
+Not deployed at the moment. Run it yourself: `pip install -r requirements.txt && streamlit run app.py`
 
 `pip install africa-coord-bus`
 
